@@ -1,0 +1,12 @@
+*.class
+*.log
+
+# Compiled directory
+bin/
+out/
+build/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
